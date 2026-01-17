@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\bin\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.exe
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\bin\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.deps.json
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\bin\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.runtimeconfig.json
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\bin\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.dll
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\bin\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.pdb
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.dll
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\refint\MatrizdeDatos_AlejandroMontaño.dll
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.pdb
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\MatrizdeDatos_AlejandroMontaño.genruntimeconfig.cache
+C:\Users\USUARIO\Documents\proyectos\MatrizdeDatos_AlejandroMontaño\obj\Debug\net9.0\ref\MatrizdeDatos_AlejandroMontaño.dll
